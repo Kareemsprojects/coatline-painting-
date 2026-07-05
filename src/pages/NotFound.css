@@ -1,0 +1,12 @@
+.notfound-section { padding: 140px 0; }
+
+.notfound-inner {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.notfound-inner .section-lede { text-align: center; }

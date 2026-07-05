@@ -1,0 +1,53 @@
+.swatch-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border: 1px solid var(--tape);
+}
+
+.swatch-chip {
+  flex: 1 1 160px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-right: 1px solid var(--tape);
+  background: var(--chalk);
+  transition: background 0.15s ease;
+}
+
+.swatch-chip:last-child { border-right: none; }
+.swatch-chip:hover { background: var(--canvas-dim); }
+
+.swatch-color {
+  width: 30px;
+  height: 30px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.swatch-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.15;
+}
+
+.swatch-label strong {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.swatch-label small {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 700px) {
+  .swatch-strip { flex-direction: column; }
+  .swatch-chip { border-right: none; border-bottom: 1px solid var(--tape); }
+  .swatch-chip:last-child { border-bottom: none; }
+}

@@ -1,0 +1,54 @@
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-body {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  max-width: 50ch;
+}
+
+.values-band {
+  background: var(--canvas-dim);
+  border-top: 1px solid var(--tape);
+  border-bottom: 1px solid var(--tape);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.value-title {
+  font-size: 1.1rem;
+  text-transform: none;
+  letter-spacing: 0;
+  margin-bottom: 10px;
+}
+
+.value-title::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 3px;
+  background: var(--rust);
+  margin-bottom: 14px;
+}
+
+.value-copy {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .about-hero-grid { grid-template-columns: 1fr; }
+  .about-hero-grid > div:first-child { order: 2; }
+  .values-grid { grid-template-columns: 1fr 1fr; }
+}
